@@ -1,1 +1,1 @@
-[Home](https://github.com/onevcat/Kingfisher/wiki/Home)
+[Home](https://github.com/KangruiYuan/XQuant/wiki/Home)
